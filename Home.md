@@ -2,9 +2,9 @@ Welcome to the LEGO_and_Open_Source wiki!
 
 This page is primarily for use in keeping track of where this presentation has been. People making changes to the presentation are encouraged to put them on GitHub, but you can write here about how you've used the existing content.
 
-Presentations of LEGO and Open Source:
-August 2nd, 2003 in Chantilly, VA (at the BrickFair LEGO convention) by Daniel Pikora (debut presentation)
+### Presentations of LEGO and Open Source:
+* August 2nd, 2003 in Chantilly, VA (at the BrickFair LEGO convention) by Daniel Pikora (debut presentation)
 
 
-The LEGO and Open Source presentation is brought to you by the following contributors:
+### The LEGO and Open Source presentation is brought to you by the following contributors:
 Daniel Pikora
